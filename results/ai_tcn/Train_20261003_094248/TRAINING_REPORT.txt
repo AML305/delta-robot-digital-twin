@@ -1,0 +1,15 @@
+ROBOT DELTA CONTINUOUS CYCLE TCN TRAINING
+Cycles: 10
+Windows: 3364
+Sample dt: 0.010000 s
+Window: 20 samples
+Horizon: 5 samples
+Candidate validation residual: 0.927697 mm
+Candidate test residual: 0.986490 mm
+Candidate test improvement: 71.78 %
+Candidate RMSE xyz: 0.783644 0.594676 0.330955 mm
+Candidate R2 xyz: 0.903399 0.870448 0.969200
+Active validation residual: NaN mm
+Active test residual: NaN mm
+Pending promotion: 1
+Physical correction: OFF

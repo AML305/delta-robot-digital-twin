@@ -1,0 +1,12 @@
+release_assets/
+*.mp4
+*.mov
+*.avi
+__pycache__/
+*.pyc
+slprj/
+*.slxc
+*.asv
+build/
+install/
+log/

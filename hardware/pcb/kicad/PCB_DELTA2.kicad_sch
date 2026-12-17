@@ -1,0 +1,727 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "2cecb629-bf46-44e8-8cb2-49ebf2feb926")
+	(paper "A4")
+	(title_block
+		(title "ROBOT_DELTA")
+		(date "2026-06-15")
+		(rev "1.0")
+		(comment 1 "Nguyễn Văn Tiến")
+		(comment 2 "Phạm Thị Thủy")
+		(comment 3 "Nguyễn Văn Quyến")
+	)
+	(lib_symbols)
+	(junction
+		(at 81.28 116.84)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "4fff81c6-f985-46be-86f6-d0b8f38adf98")
+	)
+	(junction
+		(at 170.942 86.36)
+		(diameter 0)
+		(color 0 194 0 1)
+		(uuid "68766c98-7f92-494f-993d-32689fe65cab")
+	)
+	(junction
+		(at 145.288 66.04)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "84e69b11-e17b-46fa-a1cb-35a42aef7a22")
+	)
+	(junction
+		(at 121.666 83.058)
+		(diameter 0)
+		(color 0 194 0 1)
+		(uuid "bd442ee8-ae02-4c1f-ab9f-5f54e2e6359d")
+	)
+	(junction
+		(at 170.942 100.33)
+		(diameter 0)
+		(color 0 194 0 1)
+		(uuid "e285dbb7-4d3b-4edc-a558-80ed128605a7")
+	)
+	(junction
+		(at 145.796 116.84)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "e821d9fe-bd5d-4ff1-9217-e32f2b4797a4")
+	)
+	(junction
+		(at 202.946 83.058)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "f69b61ff-c53d-4c5b-a0aa-45305435da81")
+	)
+	(bus
+		(pts
+			(xy 203.2 86.36) (xy 170.942 86.36)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "049e7713-c308-4f55-9979-a1631627d04a")
+	)
+	(bus
+		(pts
+			(xy 170.688 83.058) (xy 202.946 83.058)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "06dcb302-19cc-4bcf-b228-8f5e7b992d08")
+	)
+	(bus
+		(pts
+			(xy 81.28 116.84) (xy 83.058 117.348)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "08d5d636-dfb7-4e54-a647-82dc5d69b376")
+	)
+	(bus
+		(pts
+			(xy 81.534 116.84) (xy 81.28 116.84)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "1109c79e-f552-445c-a6a7-4f12272dccf2")
+	)
+	(bus
+		(pts
+			(xy 171.704 101.854) (xy 170.942 100.33)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "213ba53c-c9a6-4c99-b9b3-c528394d3c3c")
+	)
+	(bus
+		(pts
+			(xy 144.272 64.77) (xy 145.288 66.04)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "2bb4c2eb-0cda-44bf-a63f-096d471ae375")
+	)
+	(bus
+		(pts
+			(xy 87.63 83.058) (xy 121.666 83.058)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "2df4fa58-83ad-483a-a9c0-85aacfb761c5")
+	)
+	(bus
+		(pts
+			(xy 171.196 100.33) (xy 170.942 100.33)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "374bffe9-5192-4cb1-b66b-0932c5c080cc")
+	)
+	(bus
+		(pts
+			(xy 121.92 100.33) (xy 81.28 116.84)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "39594ed8-55e6-425b-a39f-ed9ffcdbb629")
+	)
+	(bus
+		(pts
+			(xy 121.666 83.058) (xy 120.396 82.042)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "444a194d-a12c-433a-b479-69d423e75506")
+	)
+	(bus
+		(pts
+			(xy 145.288 66.04) (xy 146.304 64.77)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "51172ccb-8166-48ec-b25e-19386f5bdb3b")
+	)
+	(bus
+		(pts
+			(xy 211.582 116.84) (xy 170.942 100.33)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "6bddb6bb-dc3a-4845-b4ab-44663bb720ec")
+	)
+	(bus
+		(pts
+			(xy 172.212 85.344) (xy 170.942 86.36)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "72f92ba1-de70-4772-a1b3-46793b10df91")
+	)
+	(bus
+		(pts
+			(xy 82.042 115.316) (xy 81.28 116.84)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "7ac89381-59fb-4e0d-8b7c-d2e07763ea83")
+	)
+	(bus
+		(pts
+			(xy 145.288 46.228) (xy 145.288 66.04)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "8a31cc34-f6b1-4e81-9551-4ccb9f4d6068")
+	)
+	(bus
+		(pts
+			(xy 201.676 84.074) (xy 202.946 83.058)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "8b29e00e-b0be-4870-a42a-854b750715c8")
+	)
+	(bus
+		(pts
+			(xy 146.05 139.7) (xy 146.05 150.622)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "b0c3cbc3-eb53-4c4d-b778-9af86bf1ce4b")
+	)
+	(bus
+		(pts
+			(xy 202.946 83.058) (xy 201.676 82.042)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "bd3435ab-44e2-43ba-aeb9-512e5f4d44de")
+	)
+	(bus
+		(pts
+			(xy 145.796 116.84) (xy 146.812 115.57)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "bf8b5100-bec1-4e53-9168-7ff458fb4c99")
+	)
+	(bus
+		(pts
+			(xy 145.796 100.33) (xy 145.796 116.84)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "c85ca1dc-0bd9-4ed3-a6ab-a968090afaad")
+	)
+	(bus
+		(pts
+			(xy 170.942 100.33) (xy 172.72 99.822)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "c97c8879-0576-4679-a2b7-134627563404")
+	)
+	(bus
+		(pts
+			(xy 120.396 84.074) (xy 121.666 83.058)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "c99b8164-f9fc-477f-91d7-8c540b7084a1")
+	)
+	(bus
+		(pts
+			(xy 144.78 115.57) (xy 145.796 116.84)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "d932a8bb-8081-4bad-b9fd-ae544e86c14a")
+	)
+	(bus
+		(pts
+			(xy 170.942 86.36) (xy 172.212 87.376)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "f4285e32-c7f7-43de-ac53-2f648787eb44")
+	)
+	(text "MCU\nSTM32VGT6"
+		(exclude_from_sim no)
+		(at 147.32 82.55 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(color 0 0 194 1)
+			)
+		)
+		(uuid "0cda225e-6a8c-4160-a279-e30f77afff4d")
+	)
+	(text "INPUT\nOpto Inputs"
+		(exclude_from_sim no)
+		(at 64.262 83.693 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(color 0 0 194 1)
+			)
+		)
+		(uuid "16844354-d114-41da-9221-e8c09caf98dd")
+	)
+	(text "OUTPUT\nRelay"
+		(exclude_from_sim no)
+		(at 146.05 129.794 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(color 0 0 194 1)
+			)
+		)
+		(uuid "22f10ce5-40a9-44c5-aebb-26d925a86ffe")
+	)
+	(text " COMMUNICATION\n UART I2C RS232 "
+		(exclude_from_sim no)
+		(at 227.965 83.82 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(color 0 0 194 1)
+			)
+		)
+		(uuid "2567e9b9-5c74-4aa4-9a3b-6e14d336328a")
+	)
+	(text "ENCODER\nABZ Receiver\n"
+		(exclude_from_sim no)
+		(at 210.566 128.778 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(color 0 0 194 1)
+			)
+		)
+		(uuid "542f556f-dc65-499c-be03-cac0cafd1cde")
+	)
+	(text "MOTION CONTROL\nPulse Dir "
+		(exclude_from_sim no)
+		(at 81.788 129.54 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(color 0 0 194 1)
+			)
+		)
+		(uuid "6742d0b3-3a92-45d6-9ec9-c175664d730e")
+	)
+	(text "STATUS\nled/Debug"
+		(exclude_from_sim no)
+		(at 147.066 157.607 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(color 0 0 194 1)
+			)
+		)
+		(uuid "6f7ac132-d14a-4550-be27-858bb93bd967")
+	)
+	(text "POWER\n24V->5V->3.3V "
+		(exclude_from_sim no)
+		(at 147.828 36.068 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(color 0 0 194 1)
+			)
+		)
+		(uuid "e74cfc01-8358-4c37-8f70-0d85ac9d8589")
+	)
+	(sheet
+		(at 120.904 116.84)
+		(size 50.292 22.86)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "1d95d81f-c347-4aab-b085-fdf3989f86e9")
+		(property "Sheetname" "OUTPUT"
+			(at 120.904 116.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../04_Output_Relay.kicad_sch"
+			(at 120.904 140.2846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_DELTA2"
+				(path "/2cecb629-bf46-44e8-8cb2-49ebf2feb926"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 121.92 25.4)
+		(size 50.165 20.955)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "31190e8c-2f16-4b32-af80-a7dfcce23287")
+		(property "Sheetname" "POWER"
+			(at 121.92 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../01_Power.kicad_sch"
+			(at 121.92 46.9396 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_DELTA2"
+				(path "/2cecb629-bf46-44e8-8cb2-49ebf2feb926"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 116.84)
+		(size 39.878 22.86)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "58811e34-5261-47e3-bf13-e4daafac6c2b")
+		(property "Sheetname" "ENCODER"
+			(at 190.5 116.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../06_Encoder.kicad_sch"
+			(at 190.5 140.1576 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_DELTA2"
+				(path "/2cecb629-bf46-44e8-8cb2-49ebf2feb926"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130.556 150.622)
+		(size 33.655 13.97)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "5c0c1bec-267f-4379-a834-0a27a0c724eb")
+		(property "Sheetname" "STATUS"
+			(at 130.556 149.9104 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../08_Status.kicad_sch"
+			(at 130.556 165.1766 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_DELTA2"
+				(path "/2cecb629-bf46-44e8-8cb2-49ebf2feb926"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 121.92 66.04)
+		(size 48.895 34.29)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "9673f657-bda4-4922-b246-b9f5dbeaba58")
+		(property "Sheetname" "MCU"
+			(at 121.92 65.3284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../02_MCU.kicad_sch"
+			(at 121.92 100.9146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_DELTA2"
+				(path "/2cecb629-bf46-44e8-8cb2-49ebf2feb926"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 58.42 116.84)
+		(size 45.212 22.86)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "b9739305-4c3f-4032-b3ce-541449311b77")
+		(property "Sheetname" "MOTION"
+			(at 58.42 116.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../05_Motion_Control.kicad_sch"
+			(at 58.42 140.2846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_DELTA2"
+				(path "/2cecb629-bf46-44e8-8cb2-49ebf2feb926"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 40.64 71.12)
+		(size 46.99 25.4)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "c1e0b86d-dd90-42f9-8d86-da914acf435d")
+		(property "Sheetname" "INPUT"
+			(at 40.64 70.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../03_Input.kicad_sch"
+			(at 40.64 97.1046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_DELTA2"
+				(path "/2cecb629-bf46-44e8-8cb2-49ebf2feb926"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 71.12)
+		(size 49.53 24.765)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "ce37ad1a-5ffd-446a-8785-7bfcbe67e141")
+		(property "Sheetname" "COMMUNICATION"
+			(at 203.2 70.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../07_Communication.kicad_sch"
+			(at 203.2 96.4696 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_DELTA2"
+				(path "/2cecb629-bf46-44e8-8cb2-49ebf2feb926"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
