@@ -1,0 +1,153 @@
+
+# ============================================================
+# DELTA ROBOT DIGITAL TWIN - GEOMETRY CONFIGURATION
+# ROS 2 Humble + RViz2
+# Source: SolidWorks measurements and MATLAB FK/IK
+# Units: millimetres (mm)
+# ============================================================
+
+robot:
+  name: delta_robot
+  type: parallel_delta
+  base_frame: base_link
+  platform_frame: movingbase
+  tcp_frame: tcp_frame
+  unit: mm
+
+# ------------------------------------------------------------
+# 1. Motor joint centers
+# Coordinates relative to base_link
+# ------------------------------------------------------------
+
+motor_centers:
+  frame: base_link
+
+  dco1: [15.94, 94.0, 32.0]
+  dco2: [-89.32, -33.23, 32.0]
+  dco3: [73.50, -60.77, 32.0]
+
+# ------------------------------------------------------------
+# 2. Upper ball joint centers (A)
+# Coordinates relative to each upper_arm link
+# ------------------------------------------------------------
+
+upper_ball_centers:
+
+  upper_arm_1:
+    A1a: [-180.28, 0.0, 20.1]
+    A1b: [-180.28, 0.0, -51.9]
+
+  upper_arm_2:
+    A2a: [-180.28, 0.0, 20.1]
+    A2b: [-180.28, 0.0, -51.9]
+
+  upper_arm_3:
+    A3a: [-180.28, 0.0, 20.1]
+    A3b: [-180.28, 0.0, -51.9]
+
+# ------------------------------------------------------------
+# 3. Platform ball joint centers (B)
+# Coordinates relative to movingbase
+# ------------------------------------------------------------
+
+platform_ball_centers:
+  frame: movingbase
+
+  B1a: [36.0, 37.5, 0]
+  B1b: [-36.0, 37.5, 0]
+
+  B2a: [-50.48, 12.43, 0]
+  B2b: [-14.48, -49.93, 0]
+
+  B3a: [14.48, -49.93, 0]
+  B3b: [50.48, 12.43, 0]
+
+# ------------------------------------------------------------
+# 4. Tool Center Point
+# Coordinates relative to movingbase
+# ------------------------------------------------------------
+
+tcp:
+  frame: movingbase
+  position: [0.0, 0.0, -3.0]
+
+# ------------------------------------------------------------
+# 5. Nominal geometric parameters
+# From MATLAB FK and IK
+# ------------------------------------------------------------
+
+nominal_dimensions:
+  Wb: 94.0
+  Up: 37.5
+  upper_arm_length: 180.28
+  lower_rod_length: 382.0
+  rod_pair_spacing: 72.0
+  motor_height: 32.0
+
+# ------------------------------------------------------------
+# 6. Joint information
+# These names must match delta_robot.urdf
+# ------------------------------------------------------------
+
+joints:
+  motors:
+    - motor_joint_1
+    - motor_joint_2
+    - motor_joint_3
+
+  upper_rod_connections:
+    - rod_joint_1a
+    - rod_joint_1b
+    - rod_joint_2a
+    - rod_joint_2b
+    - rod_joint_3a
+    - rod_joint_3b
+
+  temporary_platform_joint: platform_joint_temp
+
+# ------------------------------------------------------------
+# 7. Rod endpoint pairing
+# Each rod connects one upper point A with one platform point B
+# ------------------------------------------------------------
+
+rod_connections:
+
+  lower_rod_1a:
+    upper_point: A1a
+    platform_point: B1a
+
+  lower_rod_1b:
+    upper_point: A1b
+    platform_point: B1b
+
+  lower_rod_2a:
+    upper_point: A2a
+    platform_point: B2a
+
+  lower_rod_2b:
+    upper_point: A2b
+    platform_point: B2b
+
+  lower_rod_3a:
+    upper_point: A3a
+    platform_point: B3a
+
+  lower_rod_3b:
+    upper_point: A3b
+    platform_point: B3b
+
+# ------------------------------------------------------------
+# 8. Model settings
+# ------------------------------------------------------------
+
+model_settings:
+  use_gazebo: false
+  use_rviz2: true
+  dynamics_enabled: false
+  gravity_simulation: false
+  geometry_verified: false
+  calibration_completed: false
+
+# ============================================================
+# END OF FILE
+# ============================================================
