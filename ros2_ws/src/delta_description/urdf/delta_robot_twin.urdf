@@ -1,0 +1,305 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="delta_robot_twin">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.000100124251817046 0.00154834102951906 -0.0335607007290301" rpy="0 0 0" />
+      <mass value="11.4508086812879" />
+      <inertia ixx="0.291402411726978" ixy="2.09480840065345E-06" ixz="-4.45923722145237E-06" iyy="0.30177803494987" iyz="1.27984793525903E-06" izz="0.486725468115833" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_arm_1">
+    <inertial>
+      <origin xyz="-0.0771708541299139 -0.00411761080245066 -0.0148235117856377" rpy="0 0 0" />
+      <mass value="0.137547650380298" />
+      <inertia ixx="5.2954030881998E-05" ixy="-5.64907658052357E-06" ixz="-1.01208970014153E-07" iyy="0.000386357596589808" iyz="2.96497699281635E-08" izz="0.00037441734492845" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/upper_arm_1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/upper_arm_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_rod_1a">
+    <inertial>
+      <origin xyz="0.000324101539702221 -0.118046895510383 -0.149306851853858" rpy="0 0 0" />
+      <mass value="0.0287012246439585" />
+      <inertia ixx="0.000135115299600313" ixy="-1.4561778936384E-08" ixz="1.14715576463809E-08" iyy="8.34625981853711E-05" iyz="-6.53181692648175E-05" izz="5.23608260229558E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_1a.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_1a.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="moving_platform">
+    <inertial>
+      <origin xyz="-1.23596217982413E-08 -3.03575076188167E-09 3.75606559337022E-05" rpy="0 0 0" />
+      <mass value="0.041025365200637" />
+      <inertia ixx="1.49962238287039E-05" ixy="8.14614431361812E-13" ixz="1.78079536111942E-13" iyy="1.49962236274983E-05" iyz="-1.18705571814873E-12" izz="2.95472368772693E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/moving_platform.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/moving_platform.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_rod_1b">
+    <inertial>
+      <origin xyz="-0.000332503843408133 -0.118761883360514 -0.150435698167204" rpy="0 0 0" />
+      <mass value="0.0287012239688703" />
+      <inertia ixx="0.000135119241871142" ixy="-7.56562941979123E-09" ixz="5.9370875223129E-09" iyy="8.34601397597529E-05" iyz="-6.53162586912799E-05" izz="5.23593416122554E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_1b.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_1b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_arm_2">
+    <inertial>
+      <origin xyz="-0.0771708512536042 -0.0041176100790819 -0.014823510756088" rpy="0 0 0" />
+      <mass value="0.137547651766322" />
+      <inertia ixx="5.29540308062653E-05" ixy="-5.64907632357856E-06" ixz="-1.01209220420644E-07" iyy="0.00038635759599749" iyz="2.96497385261186E-08" izz="0.000374417345152927" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/upper_arm_2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/upper_arm_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_rod_2a">
+    <inertial>
+      <origin xyz="0.102791364082887 0.0597174369314021 -0.150343510062163" rpy="0 0 0" />
+      <mass value="0.028701221911904" />
+      <inertia ixx="9.63627492766691E-05" ixy="-2.23583537269636E-05" ixz="5.65614072705225E-05" iyy="0.000122214937277915" iyz="3.26696069509281E-05" izz="5.23610361147529E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_2a.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_2a.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_rod_2b">
+    <inertial>
+      <origin xyz="0.102328638850308 0.0586917005556431 -0.149371577560521" rpy="0 0 0" />
+      <mass value="0.028701226643543" />
+      <inertia ixx="9.63721055202107E-05" ixy="-2.23683627841529E-05" ixz="5.65638749909038E-05" iyy="0.000122207706731199" iyz="3.26599110311461E-05" izz="5.23589114744278E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_2b.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_2b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_arm_3">
+    <inertial>
+      <origin xyz="-0.0771708531947695 -0.00411761080893663 -0.0148235119755245" rpy="0 0 0" />
+      <mass value="0.137547656325229" />
+      <inertia ixx="5.29540311997495E-05" ixy="-5.64907673604996E-06" ixz="-1.01208678562412E-07" iyy="0.000386357596544664" iyz="2.96498952329838E-08" izz="0.000374417345243465" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/upper_arm_3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/upper_arm_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_rod_3a">
+    <inertial>
+      <origin xyz="-0.10290933926251 0.0590830776927327 -0.150513353151699" rpy="0 0 0" />
+      <mass value="0.0287012325168201" />
+      <inertia ixx="9.63573798262475E-05" ixy="2.23439227060055E-05" ixz="-5.65634455765132E-05" iyy="0.000122215044348283" iyz="3.26794562455457E-05" izz="5.23663029232738E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_3a.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_3a.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_rod_3b">
+    <inertial>
+      <origin xyz="-0.102603510054448 0.0594224570075749 -0.150588412060368" rpy="0 0 0" />
+      <mass value="0.0287012444288637" />
+      <inertia ixx="9.64063001331018E-05" ixy="2.23439080288638E-05" ixz="-5.65968953785396E-05" iyy="0.000122152903155199" iyz="3.26549767375131E-05" izz="5.23795236737705E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_3b.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://delta_description/meshes/lower_rod_3b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="twin_joint_upper_arm_1" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="upper_arm_1" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_upper_arm_2" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="upper_arm_2" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_upper_arm_3" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="upper_arm_3" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_lower_rod_1a" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="lower_rod_1a" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_lower_rod_1b" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="lower_rod_1b" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_lower_rod_2a" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="lower_rod_2a" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_lower_rod_2b" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="lower_rod_2b" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_lower_rod_3a" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="lower_rod_3a" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_lower_rod_3b" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="lower_rod_3b" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="twin_joint_moving_platform" type="continuous">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="moving_platform" />
+    <axis xyz="0 0 1" />
+  </joint>
+</robot>

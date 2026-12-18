@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>delta_bridge</name>
+  <version>1.0.0</version>
+  <description>UART bridge between the STM32 Delta robot controller (460800 8N1) and ROS 2 (DigitalTwinState, JointState, ControlCommand).</description>
+  <maintainer email="TODO@example.org">Robot Delta maintainers (TODO: set contact)</maintainer>
+  <license>Apache-2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>delta_msgs</depend>
+  <exec_depend>python3-serial</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
